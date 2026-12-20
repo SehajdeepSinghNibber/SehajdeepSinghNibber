@@ -1,196 +1,169 @@
-<h1 align="center">Hi 👋, I'm Sehajdeep Singh</h1>
+<h1 align="center">Hi, I'm Sehajdeep Singh</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1500&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Web+Developer+%7C+Data+Science+Enthusiast;AI+Explorer+%7C+Machine+Learning+Learner;Lifelong+Learner+%F0%9F%93%9A+%7C+Tech+Enthusiast+%F0%9F%94%A5" alt="Typing SVG" />
+  <strong>Full stack development · Data science · Applied AI</strong><br />
+  Student at Thapar Institute of Technology
 </p>
 
-<h3 align="center">Student at Thapar Institute of Technology | Tech Explorer 🚀</h3>
-
----
-
-### 🧠 About Me
-
-- 🔭 I'm currently working on **Full-Stack and System Design Projects** and exploring **AI & Machine Learning**
-- 🌱 Learning: **MongoDB, PostgreSQL, Express.js, React, Node.js, Supabase, Firebase, DevOps, Python**, and **Machine Learning**
-- 💬 Ask me about **Web Development, Python, SQL, Pandas**, and **learning resources**
-- 📫 Email: **sehajdeep.dev@yahoo.com**
-
----
-
-### 🏆 GitHub Trophies
-
 <p align="center">
-  <img 
-    src="https://github-profile-trophy.vercel.app/?username=SehajdeepSinghNibber&theme=dracula&no-frame=true&no-bg=true&margin-w=10"
-    alt="GitHub Trophies"
-  />
+  <a href="https://linkedin.com/in/sehajdeep-singh-75b50b309">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/sehajdeep_singh_2005/">Instagram</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sehajdeep.dev@yahoo.com">Email</a>
 </p>
 
 ---
 
-### 🌐 Connect with Me
+## About
 
-<p align="center">
-  <a href="https://linkedin.com/in/sehajdeep-singh-75b50b309" target="_blank">
-    <img src="https://img.icons8.com/color/60/linkedin.png" height="34" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/sehajdeep_singh_2005/" target="_blank">
-    <img src="https://img.icons8.com/color/60/instagram-new.png" height="34" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="sehajdeep.dev@yahoo.com">
-    <img src="https://img.icons8.com/color/60/gmail-new.png" height="34" alt="Email"/>
-  </a>
+- Building full stack and system design projects while exploring applied AI and machine learning.
+- Developing across JavaScript, TypeScript, Python, SQL, and modern web technologies.
+- Happy to talk about web development, Python, SQL, Pandas, and practical learning resources.
+
+## AI & LLM Engineering
+
+I’m exploring how to turn language models into useful applications, from API integration and retrieval to tool-using workflows.
+
+### Providers & APIs
+
+<p>
+  <a href="https://openai.com/" title="OpenAI"><img src="https://openai.com/favicon.ico" width="28" height="28" alt="OpenAI" /></a>
+  <a href="https://www.anthropic.com/" title="Anthropic Claude"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="28" height="28" alt="Anthropic Claude" /></a>
+  <a href="https://ai.google.dev/gemini-api" title="Google Gemini"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="28" height="28" alt="Google Gemini" /></a>
+  <a href="https://openrouter.ai/" title="OpenRouter"><img src="https://cdn.simpleicons.org/openrouter/6467F2" width="28" height="28" alt="OpenRouter" /></a>
 </p>
 
----
+OpenAI API · Anthropic Claude · Gemini API · OpenRouter
 
-### 🧰 Tech Stack
+### Frameworks & methods
 
-### 🧠 Programming Languages
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="36"/>](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="36"/>](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36"/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="36"/>](https://www.typescriptlang.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36"/>](https://www.python.org/)
-[<img src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" width="36"/>](https://www.java.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="36"/>](https://en.cppreference.com/w/c)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36"/>](https://isocpp.org/)
-[<img src="https://cdn.worldvectorlogo.com/logos/go-logo-1.svg" width="36"/>](https://go.dev/)
+<p>
+  <a href="https://www.langchain.com/" title="LangChain"><img src="https://cdn.simpleicons.org/langchain/00A67E" width="28" height="28" alt="LangChain" /></a>
+  <a href="https://www.langchain.com/langgraph" title="LangGraph"><img src="https://cdn.simpleicons.org/langgraph/00A67E" width="28" height="28" alt="LangGraph" /></a>
+  <a href="https://huggingface.co/" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="28" height="28" alt="Hugging Face" /></a>
+</p>
 
----
+LangChain · LangGraph · Hugging Face
 
-### ⚛️ Frontend & Frameworks
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="36"/>](https://react.dev/)
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="36"/>](https://nextjs.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="36"/>](https://redux.js.org/)
-[<img src="https://github.com/user-attachments/assets/54356145-a5ba-4fa5-b073-e45db5fa157f" width="36"/>](https://threejs.org/)
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" width="36"/>](https://zustand-demo.pmnd.rs/)
+RAG · vector databases · AI agents · multi-agent systems · prompt engineering
 
----
+### Application patterns
 
-### 🖥️ Backend & APIs
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="36"/>](https://nodejs.org/)
-[<img src="https://github.com/user-attachments/assets/b0302fc3-0666-43f0-bf46-52e6e3df0e8e" width="36"/>](https://expressjs.com/)
-[<img src="https://cdn.simpleicons.org/fastify/E10098" width="36"/>](https://fastify.dev/)
-[<img src="https://bun.sh/logo.svg" width="36"/>](https://bun.sh/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg" width="36"/>](https://socket.io/)
-[<img src="https://cdn.simpleicons.org/nestjs/E0234E" width="36"/>](https://nestjs.com/)
-[<img src="https://authjs.dev/img/logo-sm.png" width="36"/>](https://authjs.dev/)
-[<img src="https://cdn.simpleicons.org/graphql/E10098" width="36" />](https://graphql.org/)
-[<img src="https://fastapi.tiangolo.com/img/favicon.png" width="36"/>](https://fastapi.tiangolo.com/)
-[<img src="https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-logo.svg" width="36"/>](https://flask.palletsprojects.com/)
-[<img src="https://docs.gofiber.io/img/logo.svg" width="36" height="36"/>](https://gofiber.io/)
+LLM API integration · tool and function calling · agentic workflows · context engineering · structured outputs · model orchestration
 
----
+### AI-assisted development
 
-### 🔧 App Development
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="36"/>](https://reactnative.dev/)
-[<img src="https://streamlit.io/images/brand/streamlit-mark-color.png" width="36"/>](https://streamlit.io/)
+<p>
+  <a href="https://claude.com/product/claude-code" title="Claude Code"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="28" height="28" alt="Claude Code" /></a>
+  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="https://openai.com/favicon.ico" width="28" height="28" alt="OpenAI Codex" /></a>
+  <a href="https://github.com/features/copilot" title="GitHub Copilot"><img src="https://cdn.simpleicons.org/githubcopilot/1F6FEB" width="28" height="28" alt="GitHub Copilot" /></a>
+  <a href="https://www.cursor.com/" title="Cursor"><img src="https://cdn.simpleicons.org/cursor/2563EB" width="28" height="28" alt="Cursor" /></a>
+  <a href="https://windsurf.com/" title="Windsurf"><img src="https://cdn.simpleicons.org/windsurf/00A4FF" width="28" height="28" alt="Windsurf" /></a>
+  <a href="https://v0.dev/" title="v0"><img src="https://cdn.simpleicons.org/v0/4F46E5" width="28" height="28" alt="v0" /></a>
+</p>
 
----
+Tools I'm exploring: Claude Code · OpenAI Codex · GitHub Copilot · Cursor · Windsurf · v0
 
-### 🗄️ Database & Storage
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36"/>](https://www.mongodb.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="36"/>](https://www.postgresql.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36"/>](https://www.mysql.com/)
-[<img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" width="36"/>](https://www.sqlite.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="36"/>](https://redis.io/)
-[<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="36"/>](https://firebase.google.com/)
-[<img src="https://imgs.search.brave.com/I-jd6urhzxDeJweFcLQQS8i4DAGcL2uijL91tjcjF3k/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWNkZmVlYmUy/NmE0MzkxMmVhNDBh/OGQzN2UwNWRmNWQw/YWQ5NmQyNDU0ZDI4/OTRiOWEwZjY0NjBh/YWUyNGIzMi93d3cu/cHJpc21hLmlvLw" width="36"/>](https://www.prisma.io/)
-[<img src="https://neon.com/brand/neon-logo-dark-color.svg" width="106"/>](https://neon.com/)
+## Technical Toolkit
 
----
+### Programming languages
 
-### 📚 Libraries & Utilities
-[<img src="https://cdn.simpleicons.org/zod" width="36"/>](https://zod.dev/)
-[<img src="https://cdn.simpleicons.org/axios" width="36"/>](https://axios-http.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="36"/>](https://numpy.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="36"/>](https://pandas.pydata.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="36"/>](https://matplotlib.org/)
-[<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="36"/>](https://seaborn.pydata.org/)
-[<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="36"/>](https://scikit-learn.org/)
+<p>
+  <a href="https://isocpp.org/" title="C++"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="28" height="28" alt="C++" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="28" height="28" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28" alt="TypeScript" /></a>
+  <a href="https://www.python.org/" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" width="28" height="28" alt="Python" /></a>
+  <a href="https://go.dev/" title="Go"><img src="https://cdn.simpleicons.org/go/00ADD8" width="28" height="28" alt="Go" /></a>
+  <a href="https://en.cppreference.com/w/c" title="C"><img src="https://cdn.simpleicons.org/c/A8B9CC" width="28" height="28" alt="C" /></a>
+  <a href="https://www.java.com/" title="Java"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="28" height="28" alt="Java" /></a>
+</p>
 
----
+Also working with SQL.
 
-### 🧰 DevOps & Tools
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36"/>](https://git-scm.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="36"/>](https://github.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36"/>](https://www.docker.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="36"/>](https://kubernetes.io/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" width="36"/>](https://www.npmjs.com/)
-[<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="36"/>](https://www.postman.com/)
-[<img src="https://github.com/user-attachments/assets/43ee39df-943a-4300-8e01-7d55bf3950fd" width="36"/>](https://aws.amazon.com/)
-[<img src="https://user-images.githubusercontent.com/13700/35731649-652807e8-080e-11e8-88fd-1b2f6d553b2d.png" width="36"/>](https://www.npmjs.com/package/nodemon)
+### Frontend
 
----
+<p>
+  <a href="https://react.dev/" title="React"><img src="https://cdn.simpleicons.org/react/61DAFB" width="28" height="28" alt="React" /></a>
+  <a href="https://nextjs.org/" title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/4B5563" width="28" height="28" alt="Next.js" /></a>
+  <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="28" height="28" alt="Tailwind CSS" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://cdn.simpleicons.org/html5/E34F26" width="28" height="28" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="28" height="28" alt="CSS3" /></a>
+  <a href="https://redux.js.org/" title="Redux"><img src="https://cdn.simpleicons.org/redux/764ABC" width="28" height="28" alt="Redux" /></a>
+  <a href="https://threejs.org/" title="Three.js"><img src="https://cdn.simpleicons.org/threedotjs/2563EB" width="28" height="28" alt="Three.js" /></a>
+</p>
 
-### 🛠️ IDEs & Editors
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="36"/>](https://code.visualstudio.com/)
-[<img src="https://cdn.worldvectorlogo.com/logos/webstorm-icon.svg" width="36"/>](https://www.jetbrains.com/webstorm/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" width="36"/>](https://www.jetbrains.com/pycharm/)
-[<img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/IntelliJ_IDEA_Icon.svg" width="36"/>](https://www.jetbrains.com/idea/)
-[<img src="https://cdn.worldvectorlogo.com/logos/clion-1.svg" width="36"/>](https://www.jetbrains.com/clion/)
-[<img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" width="36"/>](https://jupyter.org/)
-[<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/cursor.svg" width="36"/>](https://cursor.sh/)
+React Native · Zustand · Bootstrap · shadcn/ui · Chakra UI · daisyUI · Material UI
 
----
+### Backend & APIs
 
-### 🎨 UI / UX & Styling
-[<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="36"/>](https://tailwindcss.com/)
-[<img src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg" width="36"/>](https://getbootstrap.com/)
-[<img src="https://avatars.githubusercontent.com/u/139895814?v=4" width="36"/>](https://ui.shadcn.com/)
-[<img src="https://img.icons8.com/?format=png&id=r9QJ0VFFrn7T&size=512" width="36"/>](https://chakra-ui.com/)
-[<img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/daisyui-icon.png" width="36"/>](https://daisyui.com/)
-[<img src="https://mui.com/static/logo.png" width="36"/>](https://mui.com/)
+<p>
+  <a href="https://nodejs.org/" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="28" height="28" alt="Node.js" /></a>
+  <a href="https://expressjs.com/" title="Express.js"><img src="https://cdn.simpleicons.org/express/4B5563" width="28" height="28" alt="Express.js" /></a>
+  <a href="https://fastify.dev/" title="Fastify"><img src="https://cdn.simpleicons.org/fastify/E10098" width="28" height="28" alt="Fastify" /></a>
+  <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://cdn.simpleicons.org/mongodb/47A248" width="28" height="28" alt="MongoDB" /></a>
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="28" height="28" alt="PostgreSQL" /></a>
+  <a href="https://dev.mysql.com/doc/" title="MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="28" height="28" alt="MySQL" /></a>
+  <a href="https://redis.io/" title="Redis"><img src="https://cdn.simpleicons.org/redis/FF4438" width="28" height="28" alt="Redis" /></a>
+  <a href="https://socket.io/docs/v4/" title="Socket.IO"><img src="https://cdn.simpleicons.org/socketdotio/4B5563" width="28" height="28" alt="Socket.IO" /></a>
+</p>
 
----
+REST APIs · WebSockets · Bun · NestJS · GraphQL · FastAPI · Flask · Go Fiber · Auth.js
 
-## 📊 GitHub Stats
+### Data, machine learning & storage
 
-<div align="center">
+<p>
+  <a href="https://www.sqlite.org/" title="SQLite"><img src="https://cdn.simpleicons.org/sqlite/003B57" width="28" height="28" alt="SQLite" /></a>
+  <a href="https://firebase.google.com/" title="Firebase"><img src="https://cdn.simpleicons.org/firebase/DD2C00" width="28" height="28" alt="Firebase" /></a>
+  <a href="https://supabase.com/" title="Supabase"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="28" height="28" alt="Supabase" /></a>
+  <a href="https://www.prisma.io/" title="Prisma"><img src="https://cdn.simpleicons.org/prisma/5A67D8" width="28" height="28" alt="Prisma" /></a>
+  <a href="https://neon.com/" title="Neon"><img src="https://cdn.simpleicons.org/neon/00E599" width="28" height="28" alt="Neon" /></a>
+  <a href="https://numpy.org/" title="NumPy"><img src="https://cdn.simpleicons.org/numpy/2F80ED" width="28" height="28" alt="NumPy" /></a>
+  <a href="https://pandas.pydata.org/" title="Pandas"><img src="https://cdn.simpleicons.org/pandas/7C3AED" width="28" height="28" alt="Pandas" /></a>
+  <a href="https://scikit-learn.org/" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="28" height="28" alt="scikit-learn" /></a>
+  <a href="https://streamlit.io/" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="28" height="28" alt="Streamlit" /></a>
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8" alt="Most-used languages">
+Matplotlib · Seaborn
 
-<img src="https://streak-stats.demolab.com?user=SehajdeepSinghNibber&hide_border=true" alt="GitHub contribution streak">
+JS utilities: Zod · Axios
 
-</div>
+### Infrastructure & developer tools
 
-## 🐍 My Contributions
+<p>
+  <a href="https://git-scm.com/" title="Git"><img src="https://cdn.simpleicons.org/git/F05032" width="28" height="28" alt="Git" /></a>
+  <a href="https://github.com/" title="GitHub"><img src="https://cdn.simpleicons.org/github/6E7681" width="28" height="28" alt="GitHub" /></a>
+  <a href="https://www.docker.com/" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" width="28" height="28" alt="Docker" /></a>
+  <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="28" height="28" alt="Kubernetes" /></a>
+  <a href="https://docs.npmjs.com/" title="npm"><img src="https://cdn.simpleicons.org/npm/CB3837" width="28" height="28" alt="npm" /></a>
+  <a href="https://www.postman.com/" title="Postman"><img src="https://cdn.simpleicons.org/postman/FF6C37" width="28" height="28" alt="Postman" /></a>
+  <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="28" height="28" alt="Visual Studio Code" /></a>
+  <a href="https://jupyter.org/" title="Jupyter"><img src="https://cdn.simpleicons.org/jupyter/F37626" width="28" height="28" alt="Jupyter" /></a>
+</p>
+
+AWS · nodemon · WebStorm · PyCharm · IntelliJ IDEA · CLion
+
+## GitHub Stats
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/SehajdeepSinghNibber/SehajdeepSinghNibber/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/SehajdeepSinghNibber/SehajdeepSinghNibber/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub contribution grid snake animation"
-      src="https://raw.githubusercontent.com/SehajdeepSinghNibber/SehajdeepSinghNibber/output/github-contribution-grid-snake.svg"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub profile statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=default" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Most-used programming languages" />
   </picture>
 </p>
 
-### 💡 Quote of the Moment
+## GitHub Trophies
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" />
+    <img src="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+  </picture>
 </p>
-
----
-
-### 🎬 Just for Fun
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600" height="270" alt="Coding gif" />
-</p>
-
----
-
-<p align="center">🚀 Keep coding, stay curious, and explore fearlessly!</p>
