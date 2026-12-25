@@ -62,7 +62,7 @@ Exploring Kubernetes, CI/CD, and cloud-native architecture.
 
 ## Selected projects
 
-### [Taskly](https://github.com/SehajdeepSinghNibber/Takly)
+### [Taskly](https://github.com/SehajdeepSinghNibber/Taskly)
 
 A full-stack task management application focused on authentication, API design, and persistent data storage.
 
