@@ -82,12 +82,30 @@ Experiments with language model APIs, conversational interfaces, and tool-enable
 
 ---
 
-## GitHub activity
+## GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub statistics" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=SehajdeepSinghNibber&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub profile statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=default" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Most-used programming languages" />
+  </picture>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SehajdeepSinghNibber&layout=compact&hide_border=true&theme=transparent" height="160" alt="Most used languages" />
+## GitHub Trophies
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" />
+    <img src="https://gitshine.com/trophy?username=SehajdeepSinghNibber&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+  </picture>
+</p>
 ---
 
 ## Let's connect
